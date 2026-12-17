@@ -1,0 +1,15 @@
+domaine: glsi.lan
+partages:
+  - nom: direction
+    chemin: /srv/samba/direction
+    groupe: direction
+    chiffrement: true
+  - nom: projets
+    chemin: /srv/samba/projets
+    groupe: projets
+    chiffrement: false
+utilisateurs:
+  - nom: dir1
+    groupe: direction
+  - nom: dev1
+    groupe: projets
